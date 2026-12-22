@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch - Kontakti</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="container header-flex">
+            <a href="index.html" class="logo">CineMatch</a>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">Ballina</a></li>
+                    <li><a href="katalogu.html">Katalogu</a></li>
+                    <li><a href="kontakti.html" class="active">Kontakti</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Kontakti</h1>
+
+        <section class="box form-box">
+            <form id="contactForm">
+                <div class="field">
+                    <label for="emri">Emri:</label>
+                    <input type="text" id="emri" name="emri" required>
+                </div>
+
+                <div class="field">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="field">
+                    <label for="zhanri">Zhanri:</label>
+                    <select id="zhanri" name="zhanri" required>
+                        <option value="">Zgjedh zhanrin</option>
+                        <option value="Sci-Fi">Sci-Fi</option>
+                        <option value="Aksion">Aksion</option>
+                        <option value="Dramë">Dramë</option>
+                        <option value="Komedi">Komedi</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="komenti">Sugjerimi (min. 10 karaktere):</label>
+                    <textarea id="komenti" name="komenti" rows="3" required></textarea>
+                </div>
+
+                <button type="submit" class="btn">Dërgo</button>
+            </form>
+
+            <div id="formMessage" class="msg hidden"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>CineMatch - Projekt studentor</p>
+        </div>
+    </footer>
+</body>
+</html>

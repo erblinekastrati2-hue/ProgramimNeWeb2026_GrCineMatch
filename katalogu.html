@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch - Katalogu</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="container header-flex">
+            <a href="index.html" class="logo">CineMatch</a>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">Ballina</a></li>
+                    <li><a href="katalogu.html" class="active">Katalogu</a></li>
+                    <li><a href="kontakti.html">Kontakti</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Katalogu</h1>
+
+        <section class="box filter-row">
+            <div>
+                <label for="searchInput">Kërko titullin:</label>
+                <input type="text" id="searchInput" placeholder="p.sh. Inception">
+            </div>
+            <div>
+                <label for="genreFilter">Zhanri:</label>
+                <select id="genreFilter">
+                    <option value="all">Të gjitha</option>
+                    <option value="Sci-Fi">Sci-Fi</option>
+                    <option value="Aksion">Aksion</option>
+                    <option value="Dramë">Dramë</option>
+                    <option value="Komedi">Komedi</option>
+                </select>
+            </div>
+            <button type="button" id="resetBtn" class="btn btn-gray">Rikthe</button>
+        </section>
+
+        <p id="noResultsMessage" class="msg error hidden">Nuk ka rezultate.</p>
+
+        <section class="movies-grid">
+            <article class="box movie-card" data-title="Inception" data-genre="Sci-Fi">
+                <h2>Inception (2010)</h2>
+                <p>Zhanri: Sci-Fi. Një ekip hyn në ëndrra për të vjedhur ose mbjellë ide.</p>
+                <button type="button" class="btn btn-small btn-fav" data-movie="Inception">Shto</button>
+            </article>
+
+            <article class="box movie-card" data-title="The Dark Knight" data-genre="Aksion">
+                <h2>The Dark Knight (2008)</h2>
+                <p>Zhanri: Aksion. Batman përballet me Joker-in në Gotham.</p>
+                <button type="button" class="btn btn-small btn-fav" data-movie="The Dark Knight">Shto</button>
+            </article>
+
+            <article class="box movie-card" data-title="Interstellar" data-genre="Sci-Fi">
+                <h2>Interstellar (2014)</h2>
+                <p>Zhanri: Sci-Fi. Udhëtim në hapësirë për të gjetur një planet të ri.</p>
+                <button type="button" class="btn btn-small btn-fav" data-movie="Interstellar">Shto</button>
+            </article>
+
+            <article class="box movie-card" data-title="The Shawshank Redemption" data-genre="Dramë">
+                <h2>The Shawshank Redemption (1994)</h2>
+                <p>Zhanri: Dramë. Miqësi dhe shpresë brenda një burgu.</p>
+                <button type="button" class="btn btn-small btn-fav" data-movie="The Shawshank Redemption">Shto</button>
+            </article>
+
+            <article class="box movie-card" data-title="Superbad" data-genre="Komedi">
+                <h2>Superbad (2007)</h2>
+                <p>Zhanri: Komedi. Dy shokë përjetojnë situata qesharake para një feste.</p>
+                <button type="button" class="btn btn-small btn-fav" data-movie="Superbad">Shto</button>
+            </article>
+
+            <article class="box movie-card" data-title="The Pursuit of Happyness" data-genre="Dramë">
+                <h2>The Pursuit of Happyness (2006)</h2>
+                <p>Zhanri: Dramë. Një baba lufton për një jetë më të mirë për djalin.</p>
+                <button type="button" class="btn btn-small btn-fav" data-movie="The Pursuit of Happyness">Shto</button>
+            </article>
+        </section>
+
+        <section class="box">
+            <h2>Të preferuarat (<span id="favCount">0</span>)</h2>
+            <p id="emptyFavMsg">Lista është bosh.</p>
+            <ul id="favoritesList" class="fav-list"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>CineMatch - Projekt studentor</p>
+        </div>
+    </footer>
+</body>
+</html>

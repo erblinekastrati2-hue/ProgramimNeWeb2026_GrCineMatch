@@ -1,0 +1,5 @@
+@"
+OneDrive/
+.849C9593*
+*.tmp
+"@ | Out-File -FilePath .gitignore -Encoding utf8
